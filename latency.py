@@ -29,11 +29,15 @@ ROUTERS = [
     {"id": "MDN-BTM", "normal": "12", "name": "SU-MDN-08-PE1-NIXMD <> KR-BTM-02-PE1-TJBBN", "desc": "ETH-TRUNK2_1X100G_via-MORA-CID: 1288741800174851", "mgmt_ip": "10.109.3.244", "peer_ip": "10.133.29.74"},
     {"id": "MDN-BTM-DMI1", "normal": "10", "name": "SU-MDN-08-PE1-NIXMD <> KR-BTM-05-PE1-TBBN2", "desc": "2x100G_DAMAI_301026", "mgmt_ip": "10.109.3.244", "peer_ip": "10.132.34.194"},
     {"id": "MDN-BTM-DMI2", "normal": "10", "name": "SU-MDN-08-PE2-NIXMD <> KR-BTM-05-PE2-TBBN2", "desc": "2x100G_DAMAI_301026", "mgmt_ip": "10.109.13.7", "peer_ip": "10.132.34.198"},
+    {"id": "BTM-DMI", "normal": "4", "name": "KR-BTM-05-PE2-TBBN2 <> RI-DUM-01-PE2-DMAI", "desc": "DAMAI_1x100G", "mgmt_ip": "10.109.13.10", "peer_ip": "10.133.28.121"},
+
     {"id": "PBR-DMAI", "normal": "4", "name": "RI-PBR-04-PE1-SNPLN <> RI-DUM-01-PE1-DMAI", "desc": "20G_MORATEL_CID:1288740400068289", "mgmt_ip": "10.109.14.6", "peer_ip": "10.132.34.142"},
     {"id": "PLG-JKT", "normal": "8", "name": "SS-PLG-08-PE1-NIXPG <> JK-CKG-04-PE2-NDCJN", "desc": "ETH3_1X100G_via_MORATEL-CID:1288741800177138", "mgmt_ip": "10.109.3.24", "peer_ip": "10.132.34.73"},
     {"id": "PBR-MDN", "normal": "10", "name": "RI-PBR-04-PE1-SNPLN <> SU-MDN-08-PE1-NIXMD", "desc": "Eth7_1x20G_via_MORATEL-CID1288741800176256", "mgmt_ip": "10.109.14.6", "peer_ip": "10.132.34.54"},
     {"id": "BDL-JKT1", "normal": "4", "name": "LA-BDL-05-PE1-USULA <> JK-KYB-134-P1-CYB1", "desc": "100G_via-MORA-CID:1288741800102824", "mgmt_ip": "10.109.14.5", "peer_ip": "10.132.34.86"},
     {"id": "BDL-JKT2", "normal": "3", "name": "LA-BDL-05-PE1-USULA <> JK-GGP-07-PE1-DCATR", "desc": "2x100G_Via_DWDM_JAL", "mgmt_ip": "10.109.14.5", "peer_ip": "10.132.37.181"},
+    {"id": "BDL-SRG", "normal": "2", "name": "LA-BDL-05-PE1-USULA <> BT-SRG-03-PE2-SMPCG", "desc": "2x100G_DWDM_JAL", "mgmt_ip": "10.109.14.5", "peer_ip": "10.132.37.185"},
+
     {"id": "SBY-MKS", "normal": "11", "name": "JI-SBY-19-PE2-DCNCX <> SN-MKS-05-PE1-NCXMS", "desc": "100G_NNI-BLIP_101225", "mgmt_ip": "10.109.4.220", "peer_ip": "10.132.30.14"},
     {"id": "SBY-BJM", "normal": "8", "name": "JI-SBY-19-PE2-DCNCX <> KS-BJM-04-PE2-NCXBM", "desc": "Eth-Trunk2_3x10G_130326 VIA TELKOM", "mgmt_ip": "10.109.4.220", "peer_ip": "10.132.33.33"},
     {"id": "KDUS-IDC-F", "normal": "8", "name": "JT-KDS-01-P1-KDUS <> JK-KYB-140-SC2-IDCD3", "desc": "Eth-Trunk0_1X400G", "mgmt_ip": "10.109.6.13", "peer_ip": "10.133.35.65"},
@@ -443,7 +447,7 @@ def update_dashboard(n, timeframe_minutes, selected_group):
     # 2. Filter Grouping
     group_mapping = {
         '3RD-PARTY': ['MDN-BTM', 'PBR-DMAI', 'PLG-JKT', 'PBR-MDN', 'BDL-JKT1', 'SBY-MKS', 'SBY-BJM', 'MDN-BTM2', 'MDN-PKB'],
-        'UNDERLAY':  ['MDN-BTM-DMI1', 'MDN-BTM-DMI2', 'BDL-JKT2', 'JMBR-KTTG', 'KTTG-CYB2', 'KTTG-KNYN', 'KTTG-CYB2-SC1', 'CRB-KLGR', 'CRB-BKR', 'CRB-PWT', 'CRB-CYB2', 'MLGJW-KLGRG', 'MLGJW-CYB1', 'MLG-CYB1','PDKN-CYB1','PWT-CYB1','PWT-MLGJW','PWT-GRUT'],
+        'UNDERLAY':  ['MDN-BTM-DMI1', 'MDN-BTM-DMI2', 'BTM-DMI', 'BDL-JKT2', 'BDL-SRG', 'JMBR-KTTG', 'KTTG-CYB2', 'KTTG-KNYN', 'KTTG-CYB2-SC1', 'CRB-KLGR', 'CRB-BKR', 'CRB-PWT', 'CRB-CYB2', 'MLGJW-KLGRG', 'MLGJW-CYB1', 'MLG-CYB1','PDKN-CYB1','PWT-CYB1','PWT-MLGJW','PWT-GRUT'],
         'OVERLAY':   ['KDUS-IDC-F', 'IDC-CRB-F', 'IDC-P1OMDT-F', 'IDC-P2OMDT-F', 'IDC-KTTG-F', 'KTTG-IDC-SC2-F', 'MLGJW-CYB1-F','JMBG-CYB1-F','PDKN-CYB1-F','MDUN-CYB1-F','CMHI-CYB1-F','PWT-CYB1-F','KLGRG-CYB2','DRCKG-IDC-F']
     }
     
