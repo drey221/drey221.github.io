@@ -35,8 +35,8 @@ ROUTERS = [
     {"id": "PLG-JKT", "normal": "8", "name": "SS-PLG-08-PE1-NIXPG <> JK-CKG-04-PE2-NDCJN", "desc": "ETH3_1X100G_via_MORATEL-CID:1288741800177138", "mgmt_ip": "10.109.3.24", "peer_ip": "10.132.34.73"},
     {"id": "PBR-MDN", "normal": "10", "name": "RI-PBR-04-PE1-SNPLN <> SU-MDN-08-PE1-NIXMD", "desc": "Eth7_1x20G_via_MORATEL-CID1288741800176256", "mgmt_ip": "10.109.14.6", "peer_ip": "10.132.34.54"},
     {"id": "BDL-JKT1", "normal": "4", "name": "LA-BDL-05-PE1-USULA <> JK-KYB-134-P1-CYB1", "desc": "100G_via-MORA-CID:1288741800102824", "mgmt_ip": "10.109.14.8", "peer_ip": "10.132.34.86"},
-    {"id": "BDL-JKT2", "normal": "3", "name": "LA-BDL-05-PE1-USULA <> JK-GGP-07-PE1-DCATR", "desc": "2x100G_Via_DWDM_JAL", "mgmt_ip": "10.109.14.5", "peer_ip": "10.132.37.181"},
-    {"id": "BDL-SRG", "normal": "2", "name": "LA-BDL-05-PE1-USULA <> BT-SRG-03-PE2-SMPCG", "desc": "2x100G_DWDM_JAL", "mgmt_ip": "10.109.14.5", "peer_ip": "10.132.37.185"},
+    {"id": "BDL-JKT2", "normal": "3", "name": "LA-BDL-05-PE1-USULA <> JK-GGP-07-PE1-DCATR", "desc": "2x100G_Via_DWDM_JAL", "mgmt_ip": "10.109.14.8", "peer_ip": "10.132.37.181"},
+    {"id": "BDL-SRG", "normal": "2", "name": "LA-BDL-05-PE1-USULA <> BT-SRG-03-PE2-SMPCG", "desc": "2x100G_DWDM_JAL", "mgmt_ip": "10.109.14.8", "peer_ip": "10.132.37.185"},
 
     {"id": "SBY-MKS", "normal": "11", "name": "JI-SBY-19-PE2-DCNCX <> SN-MKS-05-PE1-NCXMS", "desc": "100G_NNI-BLIP_101225", "mgmt_ip": "10.109.4.220", "peer_ip": "10.132.30.14"},
     {"id": "SBY-BJM", "normal": "8", "name": "JI-SBY-19-PE2-DCNCX <> KS-BJM-04-PE2-NCXBM", "desc": "Eth-Trunk2_3x10G_130326 VIA TELKOM", "mgmt_ip": "10.109.4.220", "peer_ip": "10.132.33.33"},
