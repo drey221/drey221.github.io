@@ -34,7 +34,7 @@ ROUTERS = [
     {"id": "PBR-DMAI", "normal": "4", "name": "RI-PBR-04-PE1-SNPLN <> RI-DUM-01-PE1-DMAI", "desc": "20G_MORATEL_CID:1288740400068289", "mgmt_ip": "10.109.14.6", "peer_ip": "10.132.34.142"},
     {"id": "PLG-JKT", "normal": "8", "name": "SS-PLG-08-PE1-NIXPG <> JK-CKG-04-PE2-NDCJN", "desc": "ETH3_1X100G_via_MORATEL-CID:1288741800177138", "mgmt_ip": "10.109.3.24", "peer_ip": "10.132.34.73"},
     {"id": "PBR-MDN", "normal": "10", "name": "RI-PBR-04-PE1-SNPLN <> SU-MDN-08-PE1-NIXMD", "desc": "Eth7_1x20G_via_MORATEL-CID1288741800176256", "mgmt_ip": "10.109.14.6", "peer_ip": "10.132.34.54"},
-    {"id": "BDL-JKT1", "normal": "4", "name": "LA-BDL-05-PE1-USULA <> JK-KYB-134-P1-CYB1", "desc": "100G_via-MORA-CID:1288741800102824", "mgmt_ip": "10.109.14.5", "peer_ip": "10.132.34.86"},
+    {"id": "BDL-JKT1", "normal": "4", "name": "LA-BDL-05-PE1-USULA <> JK-KYB-134-P1-CYB1", "desc": "100G_via-MORA-CID:1288741800102824", "mgmt_ip": "10.109.14.8", "peer_ip": "10.132.34.86"},
     {"id": "BDL-JKT2", "normal": "3", "name": "LA-BDL-05-PE1-USULA <> JK-GGP-07-PE1-DCATR", "desc": "2x100G_Via_DWDM_JAL", "mgmt_ip": "10.109.14.5", "peer_ip": "10.132.37.181"},
     {"id": "BDL-SRG", "normal": "2", "name": "LA-BDL-05-PE1-USULA <> BT-SRG-03-PE2-SMPCG", "desc": "2x100G_DWDM_JAL", "mgmt_ip": "10.109.14.5", "peer_ip": "10.132.37.185"},
 
@@ -79,8 +79,7 @@ ROUTERS = [
     
     {"id": "MDN-BTM2", "normal": "10", "name": "SU-MDN-01-PE2-NCXMD <> KR-BTM-01-PE1-IDCBT", "desc": "via_TELKOM-SID:8882606240945239_BoD70G", "mgmt_ip": "10.109.4.242", "peer_ip": "10.132.34.161"},
     {"id": "MDN-PKB", "normal": "8", "name": "SU-MDN-01-PE2-NCXMD <> RI-PBR-09-PE1-NCPKB", "desc": "2x10G_Via-Telkom_SID:8882606240948284", "mgmt_ip": "10.109.4.242", "peer_ip": "10.132.34.70"}
-    
-     
+         
 ]
 
 # Mengelompokkan ROUTERS berdasarkan mgmt_ip secara otomatis untuk SSH Worker
